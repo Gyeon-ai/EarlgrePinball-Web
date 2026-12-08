@@ -1,0 +1,28 @@
+{
+  "name": "얼그레 핀볼",
+  "short_name": "얼그레 핀볼",
+  "id": "../",
+  "icons": [
+    {
+      "src": "balls/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "balls/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "../",
+  "scope": "../",
+  "theme_color": "#221a1a",
+  "background_color": "#221a1a",
+  "display_override": [
+    "fullscreen",
+    "minimal-ui"
+  ],
+  "display": "standalone"
+}

@@ -10,8 +10,8 @@ export const UI_FONT_FAMILY = `'Pretendard Variable', Pretendard, 'Noto Sans KR'
 export const DOT_LINE = '#c9a27e';
 export const DOT_INK = '#110c0c';
 export const DOT_TEXT_SOFT = '#faf6f4';
-export const DOT_ACCENT = '#fa6e82';
-export const DOT_RED = '#6e2232'; // 당첨 글자 그림자
+export const DOT_ACCENT = '#f9f5e7'; // 2026-12-09 색 배열 2안 크림
+export const DOT_RED = '#b03a4e'; // 당첨 글자 그림자
 export const NAME_FONT_FAMILY = `'Noto Sans KR', sans-serif`;
 export const DOT_FONT_FAMILY = `'Galmuri11', 'Noto Sans KR', sans-serif`;
 export const NUMBER_FONT_FAMILY = `'Press Start 2P', 'Galmuri11', monospace`;
@@ -58,28 +58,28 @@ export const Themes: Record<string, ColorTheme> = {
     winnerText: '#cccccc',
   },
   dark: {
-    background: '#1e1717', // 얼그레 판 12번 "얼그레 카페 밤"(2026-12-08): 코코아 밤색 경기장, 바·동그란 장애물은 딸기빨강, 벽은 베레모 베이지
+    background: '#1e1717', // 얼그레 판 12번 "얼그레 카페 밤"(2026-12-08): 코코아 밤색 경기장, 바·동그란 장애물은 밝은 베이지, 벽은 밀크티 갈색(2026-12-09 색 배열 2안)
     marbleLightness: 75,
     marbleWinningBorder: 'white',
     skillColor: 'white',
     coolTimeIndicator: 'red',
     entity: {
       box: {
-        fill: '#fa6e82',
-        outline: '#fa6e82',
-        bloom: '#fa6e82',
-        bloomRadius: 15,
-      },
-      circle: {
-        fill: '#fa6e82',
-        outline: '#fa6e82',
-        bloom: '#fa6e82',
-        bloomRadius: 15,
-      },
-      polyline: {
         fill: '#e6be96',
         outline: '#e6be96',
         bloom: '#e6be96',
+        bloomRadius: 15,
+      },
+      circle: {
+        fill: '#e6be96',
+        outline: '#e6be96',
+        bloom: '#e6be96',
+        bloomRadius: 15,
+      },
+      polyline: {
+        fill: '#af8f74',
+        outline: '#af8f74',
+        bloom: '#af8f74',
         bloomRadius: 22,
       },
     },
